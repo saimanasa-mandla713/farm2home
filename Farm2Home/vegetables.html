@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vegetables | Farm2Home</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to bottom right, #e8f5e9, #f1f8ff);
+            margin: 0;
+        }
+
+        /* Cart Box */
+        .cart-box {
+            position: fixed;
+            top: 20px;
+            right: 30px;
+            background: #2b7a0b;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 30px;
+            font-size: 18px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 32px;
+            color: #2e7d32;
+            font-weight: 700;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            padding: 30px;
+            padding-bottom: 120px; /* Space for Go Back button */
+        }
+
+        .product-card {
+            width: 250px;
+            background: #fff;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 160px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            font-size: 20px;
+            margin-top: 10px;
+            color: #1b5e20;
+        }
+
+        .product-card p {
+            font-size: 16px;
+            color: #333;
+        }
+
+        .btn {
+            margin-top: 12px;
+            background: #2b7a0b;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background: #1e5507;
+        }
+
+        /* Bottom Go Back Button */
+        .bottom-back-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto 40px;
+            padding: 12px;
+            text-align: center;
+            background: #2e7d32;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .bottom-back-btn:hover {
+            background: #1b5e20;
+        }
+        .grid::-webkit-scrollbar {
+    height: 8px;
+}
+
+.grid::-webkit-scrollbar-thumb {
+    background: #2b7a0b;
+    border-radius: 10px;
+}
+
+
+    </style>
+
+    <script>
+        let cartCount = 0;
+
+        function addToCart(itemName) {
+            cartCount++;
+            document.getElementById("cartCount").innerText = cartCount;
+            alert(itemName + " added to cart!");
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Cart Count -->
+    <div class="cart-box">
+        🛒 Cart: <span id="cartCount">0</span>
+    </div>
+
+<h2>Fresh Vegetables</h2>
+<a href="cart.html" style="text-decoration:none;">
+    <div class="cart-box">
+        🛒 Cart: <span id="cartCount">0</span>
+    </div>
+</a>
+
+
+<div class="grid">
+
+    
+
+    <div class="product-card">
+        <img src="tomato.jpeg" />
+        <h3>Tomato</h3>
+        <p>₹25 per kg</p>
+        <button class="btn" onclick="addToCart('Tomato', 25,'Tomato.jpeg')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="potato.avif" />
+        <h3>Potato</h3>
+        <p>₹20 per kg</p>
+        <button class="btn" onclick="addToCart('Potato',20,'Potato.avif')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="onion.jpg" />
+        <h3>Onion</h3>
+        <p>₹35 per kg</p>
+        <button class="btn" onclick="addToCart('Onion',35,'onion.jpg')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="green chilles.jpg" />
+        <h3>Green Chilles</h3>
+        <p>₹32 per kg</p>
+        <button class="btn" onclick="addToCart('Green Chilles',35,'green chilles.jpg')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="red chilles.jpg" />
+        <h3>Red Chilles</h3>
+        <p>₹39 per kg</p>
+        <button class="btn" onclick="addToCart('red chilles',35,'red chilles.jpg')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="bottle gauard.jpg" />
+        <h3>Bottle gauard</h3>
+        <p>₹40 per kg</p>
+        <button class="btn" onclick="addToCart('bottle gauard',35,'bottle gauard.jpg')">Add to Cart</button>
+    </div>
+    
+    
+    <div class="product-card">
+        <img src="brinjal.jpg" />
+        <h3>Brinjal</h3>
+        <p>₹35 per kg</p>
+        <button class="btn" onclick="addToCart('brinjal',35,'brinjal.jpg')">Add to Cart</button>
+    </div>
+    <div class="product-card">
+        <img src="califlower.jpeg" />
+        <h3>califlower</h3>
+        <p>₹35 per kg</p>
+        <button class="btn" onclick="addToCart('califlower',35,'califlower.jpeg')">Add to Cart</button>
+    </div>
+
+</div>
+<script>
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        function addToCart(itemName, price, image) {
+            cart.push({ name: itemName, price: price, image: image });
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            // update cart count
+            document.getElementById("cartCount").innerText = cart.length;
+
+            alert(itemName + " added to cart!");
+        }
+    </script>
+
+<!-- Bottom Go Back Button -->
+<a href="products.html" class="bottom-back-btn">⬅ Go Back</a>
+
+</body>
+</html>

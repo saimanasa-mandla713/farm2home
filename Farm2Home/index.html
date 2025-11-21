@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm2Home</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <style>
+    /* Hero Gradient */
+    #home {
+      background: linear-gradient(to right, #2ecc71, #27ae60);
+      padding: 80px 20px;
+      color: white;
+    }
+
+    .category-card:hover {
+      transform: translateY(-7px);
+      transition: 0.3s;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+    }
+
+    #contact,
+    #about {
+      transition: 0.3s;
+    }
+
+    #contact:hover,
+    #about:hover {
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    nav {
+      font-size: 18px;
+    }
+
+    .nav-link:hover {
+      color: green !important;
+      font-weight: bold;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" style="font-size: 26px;">Farm2Home</a>
+      
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-dark" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="cart.html">Cart</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#login">Login</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="text-center">
+    <h1 class="fw-bold display-4">Fresh From Farm to Your Home 🌿</h1>
+    <p class="fs-5 mt-3">Organic • Healthy • Delivered Daily</p>
+    <a href="products.html" class="btn btn-light btn-lg mt-3 px-4 py-2 shadow">Shop Now</a>
+  </header>
+
+  <!-- Categories -->
+  <section class="container mt-5">
+    <h2 class="text-center mb-4 fw-bold">🌾 Shop by Category</h2>
+
+    <div class="row text-center">
+
+      <!-- Vegetables -->
+      <div class="col-md-4 mb-4">
+        <a href="vegetables.html" style="text-decoration:none; color:black;">
+          <div class="card p-3 shadow-sm category-card">
+            <img src="Vegetables.jpeg" class="card-img-top rounded" height="220" style="object-fit:cover;">
+            <h4 class="mt-3 fw-bold">Vegetables</h4>
+          </div>
+        </a>
+      </div>
+
+      <!-- Fruits -->
+      <div class="col-md-4 mb-4">
+        <a href="fruits.html" style="text-decoration:none; color:black;">
+          <div class="card p-3 shadow-sm category-card">
+            <img src="fruits.jpeg" class="card-img-top rounded" height="220" style="object-fit:cover;">
+            <h4 class="mt-3 fw-bold">Fruits</h4>
+          </div>
+        </a>
+      </div>
+
+      <!-- Dairy -->
+      <div class="col-md-4 mb-4">
+        <a href="dairy.html" style="text-decoration:none; color:black;">
+          <div class="card p-3 shadow-sm category-card">
+            <img src="dairy.jpg" class="card-img-top rounded" height="220" style="object-fit:cover;">
+            <h4 class="mt-3 fw-bold">Dairy Products</h4>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+ 
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="container mt-5 text-center">
+    <div class="p-4 rounded-4 shadow" style="background:#e8fbe8; border-left:5px solid #28a745;">
+
+      <h2 class="fw-bold mb-3" style="color:#1e7e34;">About Farm2Home</h2>
+
+      <p class="fs-5" style="line-height:1.6;">
+        Farm2Home brings fresh, organic produce directly from farmers to your doorstep. Our mission is to provide
+        healthy and chemical-free fruits, vegetables, and dairy products at affordable prices. We support local farmers
+        and ensure the best quality for our customers.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- Login Section -->
+  <section id="login" class="container mt-5 p-4 bg-white rounded shadow-sm" style="max-width:450px;">
+    <h2 class="fw-bold text-center mb-3">Login</h2>
+
+    <form>
+      <div class="mb-3">
+        <label class="form-label fw-bold">Email</label>
+        <input type="email" class="form-control" placeholder="Enter email" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Password</label>
+        <input type="password" class="form-control" placeholder="Enter password" required>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100 py-2">Login</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container mt-5 p-4 bg-light rounded shadow-sm">
+    <h2 class="fw-bold">Contact Us</h2>
+    <p class="fs-5">📧 Email: support@farm2home.com</p>
+    <p class="fs-5">📞 Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-3 mt-5">
+    © 2025 Farm2Home — Fresh Delivered Daily 🚜
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
